@@ -9,9 +9,9 @@
  */
 public class Cliente {
     
-    private int id;
-    private String nombre;
-    private String apellido;
-    private String correo;
-    private String direccion;
+    public int id;
+    public String nombre;
+    public String apellido;
+    public String correo;
+    public String direccion;
 }

@@ -8,9 +8,9 @@
  * @author AMARU
  */
 public class PRODUCTO {
-    private int id;
-    private String nombre;
-    private double precio;
-    private int stock;
-    private String categoria;
+    public int id;
+    public String nombre;
+    public double precio;
+    public int stock;
+    public String categoria;
 }

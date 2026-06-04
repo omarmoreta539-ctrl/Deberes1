@@ -8,9 +8,9 @@
  * @author AMARU
  */
 public class Provedor {
-    private int id;
-    private String nombre;
-    private String empresa;
-    private String telefono;
-    private String correo;
+    public int id;
+    public String nombre;
+    public String empresa;
+    public String telefono;
+    public String correo;
 }

@@ -8,10 +8,10 @@
  * @author AMARU
  */
 public class Vendedor {
-    private int id;
-    private String nombre;
-    private String apellido;
-    private String zona;
-    private double salario;
+    public int id;
+    public String nombre;
+    public String apellido;
+    public String zona;
+    public double salario;
 
 }
